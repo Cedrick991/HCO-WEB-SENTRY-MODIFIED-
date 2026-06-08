@@ -55,7 +55,7 @@ def main_dashboard():
     os.system('clear')
     print_banner()
     print(f"{BG_RED}{' '*52}{RESET}")
-    print(f"{BG_RED}{BOLD}{GREEN}       HCO WEBSITE VULNERABILITY FINDER           {RESET}{BG_RED}  {RESET}")
+    print(f"{BG_RED}{BOLD}{GREEN}        HCO WEBSITE VULNERABILITY FINDER           {RESET}{BG_RED}  {RESET}")
     print(f"{BG_RED}{' '*52}{RESET}")
     
     print(f"\n{BLUE}[1]{RESET} Full Site Audit (Vulnerability Scan)")
@@ -87,9 +87,13 @@ def main_dashboard():
         main_dashboard()
         
     elif choice == '4':
-        print(f"{GREEN}Exiting... Don't forget to like and subscribe!{RESET}")
+        print(f"{GREEN}Exiting...{RESET}")
         sys.exit()
     else:
         print(f"{RED}[!] Invalid choice.{RESET}")
         time.sleep(2)
         main_dashboard()
+
+if __name__ == "__main__":
+    fix_engine()
+    main_dashboard()
